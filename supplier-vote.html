@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="zh-Hant"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#fff2bc">
+<meta name="description" content="2026–2027 聯校親子運動會供應商投票，供各班代表登入、登記及修改票數。">
+<title>供應商投票 | 2026–2027 聯校親子運動會</title><link rel="stylesheet" href="/assets/supplier-pages.css">
+</head><body>
+<nav class="topnav" aria-label="網站主選單"><div class="shell navinner"><a class="brand" href="/index.html">學之園 × PSLP <em>運動會</em></a><div class="navlinks"><a href="/index.html">設計作品</a><a href="/vote.html">設計投票</a><a href="/suppliers.html">供應商資料</a><a href="/supplier-vote.html" aria-current="page">供應商投票</a></div></div></nav>
+<header class="hero"><div class="shell hero-inner"><div><p class="eyebrow">2026–2027 · Joint School Parent-child Sports Day</p><h1>供應商投票</h1><p class="lede">各班班代表登入後填報三間供應商的票數。可以再次登入修改，並即時查看全部已提交班別的累計結果。</p></div><div class="hero-icon" aria-hidden="true">🗳️</div></div></header>
+<main class="shell">
+<section class="login" id="login-area"><h2>班代表登入</h2><p>使用與原本設計投票相同的班別和登入密碼。各班只能編輯自己班別的供應商投票紀錄。</p>
+<form id="login-form"><div class="field"><label for="class-select">登入編號／班別</label><select id="class-select" required><option value="">請選擇班別</option></select></div><div class="field"><label for="password">班別密碼</label><input id="password" type="password" autocomplete="current-password" placeholder="輸入班別登入密碼" required></div><button id="login-button" type="submit" class="cta wide">登入供應商投票系統</button><p class="status" id="login-status" role="alert" aria-live="polite"></p></form>
+<div class="note">這是第二輪獨立投票，不會改動原來 16 款服裝設計的投票數據。<a href="/suppliers.html">按此查看供應商資料及比較</a>。</div></section>
+<section class="work" id="work-area" hidden aria-label="供應商投票工作區"><div class="welcome"><div class="identity"><div class="avatar" id="class-avatar">K2C</div><div><strong id="class-label">班代表</strong><small id="saved-status">票數紀錄</small></div></div><button type="button" class="cta white" id="logout-button">登出</button></div>
+<div class="tabs" role="tablist" aria-label="供應商投票功能"><button type="button" id="input-tab" role="tab" aria-controls="input-area" aria-selected="true" class="active">填報／修改票數</button><button type="button" id="result-tab" role="tab" aria-controls="result-area" aria-selected="false">查看總投票結果</button></div>
+<div id="input-area" role="tabpanel" aria-labelledby="input-tab"><div class="panel"><h2>本班供應商票數</h2><p>請將每間供應商的投票人數輸入下方，沒有得票請輸入 0。按「儲存票數」後才會納入統計。</p>
+<form id="vote-form"><div class="supplier-fields">
+<div class="supplier-field"><img src="/assets/suppliers/vendor-01-yellow-shirt.webp" alt="黃色純棉 T 恤"><div class="labels"><label for="votes-0">01 · 廣州吉川服飾有限公司</label><small>內地 · 230g 純棉 · RMB ¥26／件（500 件）</small></div><input type="number" id="votes-0" min="0" max="99999" step="1" inputmode="numeric" required aria-label="廣州吉川票數" placeholder="票數"></div>
+<div class="supplier-field"><img src="/assets/suppliers/vendor-02-sports-tee.webp" alt="黃色運動衫示例"><div class="labels"><label for="votes-1">02 · 4orsports Production</label><small>香港 · 熱昇華運動衫 · HK$70／件（500 件）</small></div><input type="number" id="votes-1" min="0" max="99999" step="1" inputmode="numeric" required aria-label="4orsports 票數" placeholder="票數"></div>
+<div class="supplier-field"><img src="/assets/suppliers/vendor-03-colours.webp" alt="多色 T 恤款式"><div class="labels"><label for="votes-2">03 · 印衫研究所</label><small>香港 · 210g 棉質 · HK$38.50／件（500 件）</small></div><input type="number" id="votes-2" min="0" max="99999" step="1" inputmode="numeric" required aria-label="印衫研究所票數" placeholder="票數"></div>
+</div><div class="savebar"><div><b>本班合計：<span id="current-total">0</span> 票</b><small id="dirty-indicator">尚未修改</small></div><div class="saveactions"><button type="button" class="cta light" id="reset-button">還原</button><button type="submit" class="cta" id="save-button">儲存票數</button></div></div><p class="status" id="save-status" role="status" aria-live="polite"></p></form></div><p class="low-note">如已提交，重新登入會讀取上次儲存的數字。修改後重新儲存會取代本班舊數字，不會重複計算。</p></div>
+<div id="result-area" role="tabpanel" aria-labelledby="result-tab" hidden><div class="resulttools"><div><h2>供應商總投票結果</h2><p class="muted">只包含已儲存的班別，未完成填報前屬暫時計票。</p></div><button class="cta light" id="refresh-button" type="button">↻ 更新結果</button></div>
+<div class="result-stats"><div class="mini"><small>已提交班別</small><strong id="submitted-classes">0 / 18</strong></div><div class="mini"><small>總票數</small><strong id="total-votes">0</strong></div><div class="mini"><small>目前最高票</small><strong id="leader">暫無</strong></div></div>
+<div class="panel"><div class="results" id="result-list"><p class="muted">正在讀取結果……</p></div></div>
+<div class="panel" style="margin-top:18px"><h2>18 班填報進度</h2><p>只顯示各班是否已填報；各班票數仍由其班代表獨立修改。</p><div class="classgrid" id="class-grid"></div></div>
+<p class="status" id="result-status" role="alert" aria-live="polite"></p><p class="muted" id="update-time"></p>
+</div></section>
+</main><footer class="footer">2026–2027 · 學之園海翩康城校 × PSLP Papillons LP Campus</footer>
+<script src="/assets/supplier-vote.js" defer></script>
+</body></html>

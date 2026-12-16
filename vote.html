@@ -16,6 +16,7 @@
 @media(max-width:750px){.form-grid{grid-template-columns:1fr}.summary-tiles{grid-template-columns:repeat(2,minmax(0,1fr))}.stat:last-child{grid-column:1/-1}.class-list{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:540px){.hero-inner{padding:22px 18px 29px}.wrap{padding:20px 13px 50px}.login{padding:23px 20px}.topline{align-items:center}.result-row{grid-template-columns:26px 84px minmax(0,1fr) 68px;gap:8px}.result-name{font-size:12px}.result-votes{font-size:14px}.results-panel{padding:14px}.class-list{grid-template-columns:1fr}.savebar{padding:13px;flex-wrap:wrap;bottom:6px}.savebar-actions{width:100%;justify-content:flex-end}.summary-tiles{gap:8px}.stat{padding:13px}.stat strong{font-size:24px}.tabs{gap:3px}.tab{padding:11px 8px;font-size:13px}}
 @media(prefers-reduced-motion:reduce){*,*:before,*:after{transition:none!important;scroll-behavior:auto!important}}
+.subnav{background:#fff;border-bottom:1px solid #e4e9ee}.subnav__inner{max-width:1180px;padding:10px 20px;min-height:52px;margin:0 auto;display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:6px}.subnav__inner a{display:inline-block;color:#256e78;text-decoration:none;font-size:12px;font-weight:850;padding:8px 13px;border-radius:99px}.subnav__inner a:hover,.subnav__inner a[aria-current="page"]{background:#e4f4f0;color:#0a6f78}@media(max-width:600px){.subnav__inner{padding:8px 7px;gap:2px}.subnav__inner a{font-size:11px;padding:8px 9px}}
 </style>
 </head>
 <body>
@@ -26,6 +27,7 @@
 <h1>班代表投票系統</h1>
 <p>家長服裝設計 · 班別票數登記及總結果</p>
 </div></header>
+<nav class="subnav" aria-label="網站主選單"><div class="subnav__inner"><a href="/index.html">設計作品</a><a href="/vote.html" aria-current="page">設計投票</a><a href="/suppliers.html">供應商資料</a><a href="/supplier-vote.html">供應商投票</a></div></nav>
 <main class="wrap">
 <section class="panel login" id="login-area" aria-labelledby="login-heading">
 <h2 id="login-heading">班代表登入</h2><p class="sub">請選擇所屬班別並輸入密碼。登入後只能更新自己班別的投票數字。</p>

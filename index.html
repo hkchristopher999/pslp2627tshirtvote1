@@ -21,6 +21,7 @@ h1{font-size:clamp(31px,4vw,51px);line-height:1.18;letter-spacing:-.035em;margin
 @media(max-width:920px){.gallery{grid-template-columns:repeat(2,minmax(0,1fr))}.hero__visual{width:195px}.hero__ribbon{width:165px;height:165px}.hero__ribbon strong{font-size:48px}}
 @media(max-width:600px){.hero__inner{padding:30px 23px 36px;min-height:0}.hero__visual{display:none}.schools{margin-bottom:22px}.schools__en{font-size:10px;line-height:1.45}h1{font-size:31px}.hero__subtitle{font-size:16px}.main{padding:30px 15px 62px}.intro{margin:0 5px 20px;align-items:start;flex-direction:column;gap:12px}.gallery{grid-template-columns:repeat(1,minmax(0,1fr));gap:17px}.tile__art{aspect-ratio:1.18/1}.tile__meta{padding:13px 16px}.modal{width:calc(100vw - 14px);max-height:calc(100dvh - 14px);border-radius:17px}.modal__stage{height:57dvh;min-height:210px}.modal__stage img{width:calc(100% - 48px)}.step{width:32px;height:40px;font-size:25px;border-radius:10px}.step--prev{left:3px}.step--next{right:3px}.modal__head{padding:11px 15px}.modal__sub{padding:11px 15px}.modal__bottom{padding:11px 13px}.other{padding:8px 11px}}
 @media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;transition:none!important}}
+.subnav{background:#fff;border-bottom:1px solid #e4e9ee}.subnav__inner{max-width:1180px;padding:10px 20px;min-height:52px;margin:0 auto;display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:6px}.subnav__inner a{display:inline-block;color:#256e78;text-decoration:none;font-size:12px;font-weight:850;padding:8px 13px;border-radius:99px}.subnav__inner a:hover,.subnav__inner a[aria-current="page"]{background:#e4f4f0;color:#0a6f78}@media(max-width:600px){.subnav__inner{padding:8px 7px;gap:2px}.subnav__inner a{font-size:11px;padding:8px 9px}}
 </style>
 </head>
 <body>
@@ -43,6 +44,7 @@ h1{font-size:clamp(31px,4vw,51px);line-height:1.18;letter-spacing:-.035em;margin
     </div>
   </div>
 </header>
+<nav class="subnav" aria-label="網站主選單"><div class="subnav__inner"><a href="/index.html" aria-current="page">設計作品</a><a href="/vote.html">設計投票</a><a href="/suppliers.html">供應商資料</a><a href="/supplier-vote.html">供應商投票</a></div></nav>
 <main class="main">
   <section aria-labelledby="design-title">
     <div class="intro">
